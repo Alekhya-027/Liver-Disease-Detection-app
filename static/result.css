@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card */
+.results-container {
+    background: #e5e5e5;
+    padding: 30px;
+    width: 420px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Title */
+h2 {
+    margin-bottom: 15px;
+}
+
+/* Prediction text */
+.high-risk {
+    color: red;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.low-risk {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Suggestions */
+.suggestions {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.suggestions h3 {
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Buttons */
+.button-group {
+    margin-top: 20px;
+}
+
+.button-group a {
+    text-decoration: none;
+    color: #1e3a8a;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.button-group a:hover {
+    text-decoration: underline;
+}

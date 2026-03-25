@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Liver Prediction</h2>
+
+<form action="/results" method="POST">
+
+<input type="number" name="age" placeholder="Age" required>
+
+<select name="gender">
+<option value="1">Male</option>
+<option value="0">Female</option>
+</select>
+
+<input type="number" step="any" name="tb" placeholder="Total Bilirubin" required>
+<input type="number" step="any" name="db" placeholder="Direct Bilirubin" required>
+<input type="number" name="alkphos" placeholder="Alkaline Phosphatase" required>
+<input type="number" name="sgpt" placeholder="SGPT" required>
+<input type="number" name="sgot" placeholder="SGOT" required>
+<input type="number" step="any" name="tp" placeholder="Total Protein" required>
+<input type="number" step="any" name="alb" placeholder="Albumin" required>
+<input type="number" step="any" name="ag" placeholder="A/G Ratio" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

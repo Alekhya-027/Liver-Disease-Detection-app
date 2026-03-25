@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+
+<body>
+
+<div class="results-container">
+
+    <h2>Prediction Result</h2>
+
+    <p>
+        <strong>Liver Health Status:</strong><br><br>
+
+        <span class="{{ 'high-risk' if prediction == 'Liver Disease Detected' else 'low-risk' }}">
+            {{ prediction }}
+        </span>
+    </p>
+
+    <div class="suggestions">
+
+        <h3>Recommendations:</h3>
+
+        <ul>
+
+        {% if prediction == "Liver Disease Detected" %}
+
+            <li>Consult a doctor immediately for proper diagnosis.</li>
+            <li>Avoid alcohol completely.</li>
+            <li>Reduce oily and processed food.</li>
+            <li>Take prescribed medications regularly.</li>
+            <li>Do regular liver function tests.</li>
+            <li>Maintain a healthy weight.</li>
+
+        {% else %}
+
+            <li>Your liver is healthy. Keep maintaining your lifestyle.</li>
+            <li>Eat a balanced and nutritious diet.</li>
+            <li>Exercise regularly.</li>
+            <li>Avoid excessive alcohol intake.</li>
+            <li>Stay hydrated.</li>
+            <li>Go for routine health checkups.</li>
+
+        {% endif %}
+
+        </ul>
+
+    </div>
+
+    <div class="button-group">
+        <a href="/form">Predict Again</a>
+        <a href="/logout">Logout</a>
+    </div>
+
+</div>
+
+</body>
+</html>
